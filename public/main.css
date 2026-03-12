@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Pacifico&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #faf9f6;
+  font-family: "Pacifico", cursive;
+}
+
+header {
+  height: 10vh;
+  width: 100%;
+  border-bottom: 2px solid #000;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+main {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 3rem;
+  font-family: "Kaushan Script", cursive;
+  color: #3f90d3;
+}
+a {
+  text-decoration: none;
+}
+nav button {
+  display: block;
+}
+.navList {
+  display: none;
+  list-style-type: none;
+  font-size: 20px;
+}
+a{
+  color: #3F90D3;
+}
+@media screen and (min-width: 400px) {
+  .navList {
+    display: flex;
+    gap: 12px;
+  }
+  nav button {
+    display: none;
+  }
+}

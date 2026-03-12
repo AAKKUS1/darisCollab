@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Pacifico&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #faf9f6;
+  font-family: "Pacifico", cursive;
+}
+
+.header {
+  height: 10vh;
+  width: 100%;
+  border-bottom: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.header__title {
+  font-size: 3rem;
+  font-family: "Kaushan Script", cursive;
+  color: #3f90d3;
+}
+
+.nav__menu-btn {
+  width: 100px;
+  height: 40px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  display: block;
+  background: #fff;
+  border: 1px solid #dfdfdf;
+}
+
+.nav__list {
+  display: none;
+  list-style-type: none;
+  font-size: 20px;
+  gap: 12px;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: #3f90d3;
+}
+
+.main {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.form {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.form__group {
+  width: 100%;
+}
+
+.form__label {
+  margin-left: 10px;
+  display: block;
+}
+
+.form__input,
+.form__btn {
+  width: 100%;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid #dfdfdf;
+  background: #fff;
+}
+
+.form__btn {
+  border: 1px solid #5f5f5f;
+  cursor: pointer;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 600px;
+}
+
+.table_header {
+  border: 1px solid rgb(160 160 160);
+  padding: 8px 10px;
+  text-align: left;
+  background-color: #f2f2f2;
+}
+
+.table_cell {
+  border: 1px solid rgb(160 160 160);
+  padding: 8px 10px;
+}
+
+.btn {
+  width: 100px;
+  height: 40px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.btn--modify {
+  background-color: #ffffb0;
+}
+
+.btn--delete {
+  background-color: #ff8585;
+}
+
+@media screen and (min-width: 400px) {
+  .form {
+    width: 20%;
+  }
+
+  .nav__menu-btn {
+    display: none;
+  }
+
+  .nav__list {
+    display: flex;
+  }
+}
+
+tr td:last-child {
+  display: flex;
+  gap: 12px;
+  border: none;
+}
